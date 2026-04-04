@@ -1,0 +1,146 @@
+.hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: linear-gradient(rgba(18, 48, 54, 0.24), rgba(19, 46, 51, 0.781)), url('../../assets/back_3.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+
+    width: 100%;
+    min-height: 90vh;
+    margin: auto;
+}
+
+.heroText {
+    align-items: flex-start;
+    margin-left: 150px;
+    color: var(--background);
+}
+
+.waveContainer {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+.floatingTitle {
+    font-size: 4rem;
+    animation: float 3s ease-in-out infinite;
+}
+
+.floatingTitle span {
+    display: inline-block;
+    font-size: 4rem;
+    animation: wave 2s ease-in-out infinite;
+    margin-right: 3px;
+
+    background: linear-gradient(140deg, #86ebff, #519CAB, #86ebff);
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    background-clip: text;
+    color: transparent;
+}
+
+
+.heroH2 {
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.heroH3 {
+    font-weight: 400;
+    font-size: 20px;
+    color: var(--primary-lighter);
+}
+
+.heroLogos {
+    display: flex;
+    font-size: 25px;
+    margin: 20px 0 0 150px;
+    gap: 10px;
+    color: var(--background);
+}
+
+.logo {
+    text-decoration: none;
+    color: inherit;
+}
+
+.logo:hover {
+    color: var(--primary-light);
+    cursor: pointer;
+    transform: scale(1) translateY(-3px);
+}
+
+h1 {
+    font-weight: 900;
+}
+
+/*DARK MODE*/
+[data-theme='dark'] .heroText {
+    color: var(--text-prim);
+
+    transition: 0.5s;
+}
+
+[data-theme='dark'] .logo {
+    color: var(--text-prim);
+
+    transition: 0.5s;
+}
+
+[data-theme='dark'] .logo:hover {
+    color: var(--primary-dark);
+
+}
+
+/*MEDIA QUERY*/
+
+
+/*TABLET*/
+@media (max-width: 768px) {
+    .waveContainer {
+        align-items: center;
+        justify-content: center;
+    }
+    .heroText {
+        align-items: center;
+        justify-content: center;
+        margin: auto;
+        text-align: center;
+        margin: 0;
+    }
+
+    .heroLogos {
+        align-items: center;
+        justify-content: center;
+        margin: 30px 0 0 0;
+        gap: 30px;
+        font-size: 32px;
+    }
+}
+
+/*MOBILE*/
+@media (max-width: 500px) {
+    .heroLogos {
+        font-size: 32px;
+    }
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0px) scale(1);
+    }
+    50% {
+        transform: translateY(-10px) scale(1.01);
+    }
+    100% {
+        transform: translateY(0px) scale(1);
+    }
+}

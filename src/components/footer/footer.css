@@ -1,0 +1,13 @@
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 15px 20px;
+    border-top: 1px solid var(--gray);
+    font-size: 14px;
+}
+
+.heart {
+ margin: 0 10px 0 10px;
+}

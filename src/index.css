@@ -1,0 +1,77 @@
+:root {
+    --text-prim: #1F2933;
+    --text-seco: #4B5563;
+    --text-third: #6B7280;
+    
+    --background: #fafeff;
+    
+    --primary: #519CAB;
+    --primary-dark: #275B66;
+    --primary-light: #8ACEDB;
+    --primary-lighter: #9edce9;
+
+    --gray-light: #E5E5E5;
+    --gray: #6B7280;
+
+
+    /*FONTES*/
+    --roboto: 'Roboto', sans-serif;
+
+    font: 16px var(--roboto);
+    letter-spacing: 0.10px;
+    color: var(--text-prim);
+    background-color: var(--background);
+    transition: 0.5s;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+[data-theme='dark'] {
+    --background: #1F2933;
+
+    --text-prim: #E5E5E5;
+
+    transition: 0.5s;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*MEDIDAS*/
+h1 {
+    font-size: 48px;
+}
+
+h2 {
+    font-size: 34px;
+    font-weight: 800;
+}
+
+h3 {
+    font-size: 28px;
+    font-weight: 600;
+}
+
+h1, h2, h3 {
+  line-height: 1.2;
+}
+
+P {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/*
+WEIGHT - FONTES
+
+Thin 100 | Extra Light 200 | Light 300 
+Regular 400 
+Medium 500 | Semibold 600 
+Bold 700 | Extrabold 800 | Black 900
+
+*/
